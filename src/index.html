@@ -5,12 +5,325 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Assignment 3 - Landing Page</title>
     <link href="./output.css" rel="stylesheet" />
+    
   </head>
-  <body>
+  <body class="font-primary">
     <!-- ========== NAVBAR ========== -->
+    <header class="bg-black text-white px-8 py-4 relative">
+      <div class="flex items-center">
+        <div class="flex-1">
+          <h1 class="text-[24px] font-bold pl-0 md:pl-28 ">Tech.</h1>
+        </div>
 
+        <nav class="hidden md:block pl-20">
+          <ul class="flex space-x-10 ">
+            <li>
+              <a href="#about" class="hover:text-gray-400 transition">About</a>
+            </li>
+            <li>
+              <a href="#services" class="hover:text-gray-400 transition"
+                >Service</a
+              >
+            </li>
+            <li>
+              <a href="#work" class="hover:text-gray-400 transition"
+                >Our Work</a
+              >
+            </li>
+            <li>
+              <a href="#team" class="hover:text-gray-400 transition">Team</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="flex-1 flex justify-end items-center gap-4 pr-20">
+          <button
+            class="hidden md:block bg-[#421abc] px-10 py-2 rounded-full font-medium hover:brightness-110 transition"
+          >
+            <a href="#contact">Contact Us</a>
+          </button>
+
+          <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5">
+            <span class="w-6 h-0.5 bg-white"></span>
+            <span class="w-6 h-0.5 bg-white"></span>
+            <span class="w-6 h-0.5 bg-white"></span>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden absolute top-full left-0 w-full bg-black border-t border-gray-800 p-8 md:hidden z-50"
+        
+      >
+        <ul class="flex flex-col space-y-6 text-center">
+          <li><a href="#about" class="text-lg">About</a></li>
+          <li><a href="#services" class="text-lg">Service</a></li>
+          <li><a href="#work" class="text-lg">Our Work</a></li>
+          <li><a href="#team" class="text-lg">Team</a></li>
+          <li>
+            <button
+              class="w-full bg-[#421abc] px-5 py-3 rounded-lg font-medium"
+            >
+              <a href="#contact">Contact Us</a>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </header>
     <!-- ========== HERO SECTION ========== -->
+    <main>
+      <section
+        class="relative flex items-center bg-linear-to-b from-black to-[#210a5e] text-white px-20 overflow-hidden"
+      >
+        <div
+          class="max-w-360 mx-auto w-full flex flex-col md:flex-row items-center justify-between gap-10"
+        >
+          <div class="flex-1.5 space-y-8 z-10">
+            <h1 class="text-[60px] font-bold leading-[1.1] mb-6 tracking-tight mt-10 ">
+              Build with the <span class="italic">Future</span>.
+            </h1>
+            <p class="text-gray-400 text-lg max-w-lg leading leading-relaxed">
+              From building sleek websites and mobile apps to integrating AI
+              solutions, we help brands turn ideas into powerful digital
+              experiences that connect, engage, and scale.
+            </p>
+            <button
+              class="bg-[#421abc] px-5 py-3 w-75 rounded-full font-medium"
+            >
+              <a href="#contact">Let's Talk</a>
+            </button>
+          </div>
+          <div class="flex-1 flex justify-end">
+            <img
+              src="../assets/images/hand.png"
+              alt="Hand holding phone"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== WHO WE ARE SECTION ========== -->
+
+      <section
+        id="about"
+        class="relative items-center bg-black px-20 py-10 md:py-20 overflow-hidden"
+      >
+        <div
+          class="max-w-360 mx-auto w-full text-center justify-center flex-col items-center gap-10"
+        >
+          <h2 class="md:text-[40px] text-[28px] text-white font-bold mb-6 font">Who We Are</h2>
+          <p class="text-[18px] text-[#717680] md:text-[#717680] md:text-[32px] space-[32px] leading-relaxed">
+            We're a group of tech students trained in
+            <strong class="text-white"
+              >building real-world digital products.</strong
+            >
+            From coding to design, we
+            <strong class="text-white"
+              >craft modern solutions for modern problems.</strong
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ========== SERVICES SECTION ========== -->
+
+      <section
+        id="services"
+        class="relative items-center bg-black px-20 py-10 md:py-20 overflow-hidden"
+      >
+        <div class="relative z-10 gap-4 mb-16">
+          <h2 class="text-center text-white md:text-[40px] text-[28px] font-bold">
+            What We Do
+          </h2>
+          <p class="text-[#717680] md:text-[20px] text-[14px] text-center">
+            We offer simple tech solutions to help your ideas grow.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/Website.svg"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold">Web Development</h3>
+            <p class="text-[#717680] text-[14px]">
+              Modern websites using HTML, CSS, JavaScript, and frameworks.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/Mobile.svg"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold">App Development</h3>
+            <p class="text-[#717680] text-[14px]">
+              Mobile and desktop apps tailored for your needs.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/AI.svg"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold">AI Integration</h3>
+            <p class="text-[#717680] text-[14px]">
+              Smart solutions using AI-powered tools and automation.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/UI.svg"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold">UI/UX Design</h3>
+            <p class="text-[#717680] text-[14px]">
+              Clean and functional designs for better user experience.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/Landing Page.svg"
+                class="items-center"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold text-center">
+              Landing Page Design
+            </h3>
+            <p class="text-[#717680] text-[14px] text-center">
+              High-converting landing pages for your product or business.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon">
+              <img
+                src="/Challenge/challenge-3-nicholas53-s/assets/icons/CMS.svg"
+                alt="icon"
+              />
+            </div>
+            <h3 class="md:text-[20px] text-[18px] text-white font-bold">CMS Integration</h3>
+            <p class="text-[#717680] text-[14px]">
+              Easy-to-manage websites with WordPress or Webflow.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== PORTOFOLIO ========== -->
+
+    <section id="work" class="bg-black px-20 py-10 md:py-20">
+      <h2 class="md:text-[40px] text-[28px] text-white font-bold font text-center">
+        Our Work
+      </h2>
+      <p
+        class="text-[#717680] md:text-[20px] text-[14px] space-[32px] leading-relaxed text-center"
+      >
+        See what we've built with passion and purpose
+      </p>
+
+      <div
+        class="flex-1 pt-10 md:grid md:grid-cols-3 gap-5 p-6 w-full max-w-300 mx-auto "
+      >
+        <figure class="portfolio-item">
+          <img src="../assets/images/Portofolio 1.png" alt="Portfolio 1" />
+          <figcaption class="text-white">Portfolio 1</figcaption>
+        </figure>
+
+        <figure class="portfolio-item">
+          <img src="../assets/images/Portofolio 2.png" alt="Portfolio 2" />
+          <figcaption class="text-white">Portfolio 2</figcaption>
+        </figure>
+
+        <figure class="portfolio-item">
+          <img src="../assets/images/Portofolio 3.png" alt="Portfolio 3" />
+          <figcaption class="text-white">Portfolio 3</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== TEAM ========== -->
+
+    <section id="team" class="bg-black px-20 py-10 md:py-20">
+            <div class="team-header">
+            <h2 class="md:text-[40px] text-[28px] text-white font-bold font text-center">Meet the Team</h2>
+            <p class="text-[#717680] md:text-[20px] text-[14px] text-center">A group of future-ready tech makers.</p>
+            </div>  
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="../assets/images/Jasper Kim 2.png" alt="Jasper Kim">
+                    <h3 class="text-white">Jasper Kim</h3>
+                    <span class="text-gray-400">Project Manager</span>
+                </div>
+
+                <div class="team-member">
+                    <img src="../assets/images/Alex Jonathan.png" alt="Alex Jonathan">
+                    <h3 class="text-white">Alex Jonathan</h3>
+                    <span class="text-gray-400">Full Stack Developer</span>
+                </div>
+
+                <div class="team-member">
+                    <img src="../assets/images/Mario Lopez.png" alt="Mario Lopez">
+                    <h3 class="text-white">Mario Lopez</h3>
+                    <span class="text-gray-400">UI/UX Designer</span>
+                </div>
+
+                <div class="team-member">
+                    <img src="../assets/images/Jasper Kim.png" alt="Jasper Kim">
+                    <h3 class="text-white">Jasper Kim</h3>
+                    <span class="text-gray-400">Data Scientist</span>
+                </div>
+            </div>
+        </section>
+
+    <!-- ========== CONTACT ========== -->
+
+    <section id="contact" class="bg-black px-20 py-10 md:py-20">
+            
+            <h2 class="md:text-[40px] text-[28px] text-white font-bold font text-center">Let's Collaborate</h2>
+            <p class="text-[#717680] md:text-[20px] text-[14px] text-center">Need a tech team? We're ready to help</p>
+            
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name" class="text-white">Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="text-white">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="message" class="text-white">Message</label>
+                    <textarea id="message" class="resize-none h-[134px]" placeholder="Enter your message"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send</button>
+            </form>
+        </section>
+    </main>
 
     <!-- ========== FOOTER ========== -->
+    <footer class="bg-black py-10 border-t border-white/10">
+      <p class="text-center text-gray-500">
+        © 2025 Web Programming Hack. All rights reserved.
+      </p>
+    </footer>
   </body>
 </html>
