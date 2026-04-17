@@ -61,10 +61,10 @@ wph-assignment-3/
 
 ### Wajib Dipenuhi
 
-- [ ] Semua styling menggunakan **Tailwind CSS** saja, tidak boleh ada custom CSS kecuali `@apply`
-- [ ] Halaman harus **responsif**, tampil baik di mobile maupun desktop
-- [ ] Gunakan utility class Tailwind untuk semua keperluan styling: spacing, typography, warna, dan layout
-- [ ] Tidak boleh ada CSS tradisional seperti `.nama-class { color: red }`
+- [✔️] Semua styling menggunakan **Tailwind CSS** saja, tidak boleh ada custom CSS kecuali `@apply`
+- [✔️] Halaman harus **responsif**, tampil baik di mobile maupun desktop
+- [✔️] Gunakan utility class Tailwind untuk semua keperluan styling: spacing, typography, warna, dan layout
+- [✔️] Tidak boleh ada CSS tradisional seperti `.nama-class { color: red }`
 
 ### Komponen Minimum
 
@@ -175,14 +175,14 @@ Setelah itu, buka repositorimu di GitHub dan buat **Pull Request** dari branch `
 
 Pastikan semua poin ini sudah terpenuhi sebelum kamu mengumpulkan:
 
-- [ ] Semua styling menggunakan Tailwind utility class
-- [ ] Tidak ada custom CSS (kecuali `@apply` jika digunakan)
-- [ ] Navbar sudah ada dan berfungsi
-- [ ] Hero section sudah ada
-- [ ] Footer sudah ada
+- [✔️] Semua styling menggunakan Tailwind utility class
+- [✔️] Tidak ada custom CSS (kecuali `@apply` jika digunakan)
+- [✔️] Navbar sudah ada dan berfungsi
+- [✔️] Hero section sudah ada
+- [✔️] Footer sudah ada
 - [ ] Halaman responsif di mobile dan desktop
 - [ ] Tailwind breakpoints (`sm:`, `md:`, `lg:`) digunakan sesuai kebutuhan
-- [ ] Kode rapi, indentasi benar, tidak ada kode yang tidak terpakai
+- [✔️] Kode rapi, indentasi benar, tidak ada kode yang tidak terpakai
 - [ ] Project sudah di-push ke GitHub di branch `feat/tailwind`
 - [ ] Pull Request sudah dibuat di GitHub
 
